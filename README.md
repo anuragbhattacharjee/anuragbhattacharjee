@@ -53,6 +53,3 @@ A colorful terminal time tracker for Linux. Tag sessions, view weekly/monthly su
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anuragbhattacharjee/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/anuragbhattacharjee)
 
----
-
-![Anurag's GitHub Stats](https://github-readme-stats.vercel.app/api?username=anuragbhattacharjee&show_icons=true&theme=github_dark&hide_border=true)
