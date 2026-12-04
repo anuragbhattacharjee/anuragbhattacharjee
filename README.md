@@ -57,9 +57,11 @@ For my **M.Sc. in Computer Science with an AI specialization** at Western Univer
 
 I'm building mobile apps with React Native and Expo, and testing AWS Lambda and S3 workflows locally.
 
-### [AI Portfolio Assistant](https://anuragbhattacharjee.github.io/projects/ai-portfolio-assistant/)
+### [AI Portfolio Assistant](https://github.com/anuragbhattacharjee/career-copilot)
 
 I'm building a Q&A assistant so recruiters can ask about my work and follow citations to the relevant experience or project. I built a local Python search server and client with the Model Context Protocol (MCP), and used simulated Amazon Bedrock responses to test how the assistant handles citations. I also designed a FastAPI pipeline to combine keyword and vector search and rerank the results.
+
+[Project write-up](https://anuragbhattacharjee.github.io/projects/ai-portfolio-assistant/)
 
 ### [Portfolio](https://anuragbhattacharjee.github.io/)
 
